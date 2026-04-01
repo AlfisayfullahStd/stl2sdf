@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+     <model name="mesh">
+         <static>0</static>
+         <self_collide>0</self_collide>
+         <allow_auto_disable>1</allow_auto_disable>
+         
+         <link name="link">
+             <gravity>1</gravity>
+             <self_collide>0</self_collide>
+             <kinematic>0</kinematic>
+             
+             <inertial>
+                 <mass>1006218.41</mass>
+                 <pose>0.0 42.28 -0.0 0 0 0</pose>
+                 <inertia>
+                     <ixx>1702048808.58185</ixx>
+                     <ixy>-7.33922</ixy>
+                     <ixz>131693.16457</ixz>
+                     <iyy>1741590012.11489</iyy>
+                     <iyz>160.99275</iyz>
+                     <izz>1699732865.48022</izz>
+                 </inertia>
+             </inertial>
+             
+             <collision name="collision">
+                 <max_contacts>20</max_contacts>
+                 <pose>0 0 0 0 0 0</pose>
+                 <geometry>
+                     <mesh>
+                         <uri>/home/fluks/Documents/stl2sdf/base_link.stl_sdf/mesh.stl</uri>
+                         <scale>1.0 1.0 1.0</scale>
+                     </mesh>
+                 </geometry>
+             </collision>
+             
+             <visual name="visual">
+                 <cast_shadows>1</cast_shadows>
+                 <transparency>0</transparency>
+                 <pose>0 0 0 0 0 0</pose>
+                 <material>
+                     <lighting>1</lighting>
+                     <ambient>0.15 0.75 0.35 1</ambient>
+                     <diffuse>0.1 0.95 0.25 1</diffuse>
+                     <specular>0.01 0.01 0.01 1</specular>
+                     <emissive>0 0 0 1</emissive>
+                 </material>
+                 <geometry>
+                     <mesh>
+                         <uri>/home/fluks/Documents/stl2sdf/base_link.stl_sdf/mesh.stl</uri>
+                         <scale>1.0 1.0 1.0</scale>
+                     </mesh>
+                 </geometry>
+             </visual>
+         </link>
+     </model>
+ </sdf>

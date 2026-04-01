@@ -37,8 +37,6 @@ if __name__ == "__main__":
 
     print("Merging vertices closer than a pre-set constant...")
     mesh.merge_vertices()
-    print("Removing duplicate faces...")
-    mesh.remove_duplicate_faces()
     print("Making the mesh watertight...")
     trimesh.repair.fill_holes(mesh)
     # print("Fixing inversion and winding...")
